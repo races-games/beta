@@ -1,5 +1,5 @@
 {
-  "$schema": "../../../packages/data-loaders/schema.json",
+  "$schema": "../../../../../packages/data-loaders/schema.json",
   "inputs": {
     "resolution": "4k"
   },
@@ -39,7 +39,15 @@
       "type": "data",
       "source": {
         "kind": "rest",
-        "url": "/assets/circuit/nords/limits.json"
+        "url": "/assets/circuit/nords/racing-line.json"
+      }
+    },
+    {
+      "id": "config",
+      "type": "data",
+      "source": {
+        "kind": "rest",
+        "url": "/assets/circuit/nords/config.json"
       }
     }
   ]

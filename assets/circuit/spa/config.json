@@ -1,0 +1,21 @@
+{
+  "sun": {
+    "color": "#fff0dc",
+    "intensity": 6,
+    "azimuth": 60,
+    "elevation": 159
+  },
+  "shadow": {
+    "mapSize": 2048,
+    "distance": 700,
+    "splits": [14, 50, 190]
+  },
+  "scene": {
+    "environmentIntensity": 1.15,
+    "backgroundIntensity": 1.2,
+    "toneMappingExposure": 0.8,
+    "toneMapping": 7,
+    "fog": {"color": "#d9dbe0", "density": 0.0003},
+    "decals": ["skids", "roadt", "grasslrpa", "xian", "aultraz"]
+  }
+}

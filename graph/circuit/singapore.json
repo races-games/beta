@@ -39,7 +39,7 @@
       "type": "data",
       "source": {
         "kind": "rest",
-        "url": "/assets/circuit/singapore/limits.json"
+        "url": "/assets/circuit/singapore/racing-line.json"
       }
     }
   ]

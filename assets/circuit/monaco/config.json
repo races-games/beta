@@ -1,0 +1,43 @@
+{
+  "sun": {
+    "color": "#f9f9f9",
+    "intensity": 6,
+    "azimuth": 30,
+    "elevation": 110
+  },
+  "shadow": {
+    "mapSize": 2048,
+    "distance": 700,
+    "splits": [14, 50, 190]
+  },
+  "scene": {
+    "environmentIntensity": 0.8,
+    "backgroundIntensity": 2.0,
+    "toneMappingExposure": 0.9,
+    "toneMapping": 7,
+    "fog": {"color": "#aed4ee", "density": 0.0003},
+    "decals": ["skidmark", "groove", "decals_a"]
+  },
+  "surface": {
+    "asphalt": {
+      "friction": 1.0,
+      "vibration": 0.0,
+      "damping": 0.0
+    },
+    "kerb": {
+      "friction": 0.99,
+      "vibration": 0.0,
+      "damping": 0.0
+    },
+    "grass": {
+      "friction": 0.46,
+      "vibration": 0.0,
+      "damping": 0.0
+    },
+    "gravel": {
+      "friction": 0.26,
+      "vibration": 0.0,
+      "damping": 0.0
+    }
+  }
+}

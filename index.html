@@ -2,38 +2,59 @@
 <html lang="pt-br">
 <head>
   <meta charset="utf-8" />
-  <link rel="icon" type="image/svg+xml" href="/delta.svg" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>DELTA SIM RACING</title>
-
-  <script type="application/ld+json">{"@context": "https://schema.org","@type": "VideoGame","name": "Races Games Delta","url": "https://races.games","description": "Simulador de corrida com gráficos 3D de alta qualidade feito para web","genre": ["Racing", "Simulation", "Sports", "SIM"],"gamePlatform": "Web Browser","applicationCategory": "Game","inLanguage": "pt-BR","author": {"@type": "Person","name": "Guilherme Siquinelli"},"offers": {"@type": "Offer","price": "0","priceCurrency": "BRL","availability": "https://schema.org/InStock"},"operatingSystem": "Windows, macOS, Linux, Android, iOS"}</script>
-
-  <script src="//unpkg.com/@ungap/custom-elements"></script>
-  <script type="module" crossorigin src="/assets/index-rFRjapV2.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-Bj62Um5c.css">
-  <script>(function (w, d, s, l, i) {
-      w[l] = w[l] || []; w[l].push({
-        'gtm.start':
-          new Date().getTime(), event: 'gtm.js'
-      }); var f = d.getElementsByTagName(s)[0],
-        j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
-          'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
-    })(window, document, 'script', 'dataLayer', 'GTM-PTKZCFJB');</script>
-</head>
-
-<body>
-  <span style="visibility: hidden; position: fixed">.</span>
+  <title>Delta Sim Racing: simulador de F1 no navegador</title>
+  <meta name="description" content="Simulador de F1 que roda no navegador, com suporte a volante e force feedback. Corra em Spa, Mônaco e Nürburgring." />
+  <link rel="canonical" href="https://races.games/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:url" content="https://races.games/" />
+  <meta property="og:title" content="Delta Sim Racing" />
+  <meta property="og:description" content="Simulador de F1 que roda no navegador, com suporte a volante e force feedback." />
+  <meta property="og:image" content="https://races.games/delta.webp" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <base href="/" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": ["VideoGame", "WebApplication"],
+      "name": "Delta Sim Racing",
+      "url": "https://races.games/",
+      "image": "https://races.games/cover.jpg",
+      "description": "Simulador de F1 que roda no navegador, com suporte a volante e force feedback. Corra em Spa, Mônaco e Nürburgring.",
+      "genre": ["Racing", "Simulation"],
+      "playMode": "https://schema.org/SinglePlayer",
+      "gamePlatform": "Web Browser",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Windows, macOS, Linux",
+      "browserRequirements": "Requer WebGPU",
+      "inLanguage": "pt-BR",
+      "isAccessibleForFree": true,
+      "author": {
+        "@type": "Person",
+        "name": "Guilherme Siquinelli"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "BRL"
+      }
+    }
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <script type="module" crossorigin src="/assets/index-BxuAR1Jr.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-J5C6vJph.css">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-FYY3EY8Z1K"></script>
   <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    gtag('js', new Date());
-
-    gtag('config', 'G-FYY3EY8Z1K');
+    window.dataLayer = window.dataLayer || []
+    function gtag() { dataLayer.push(arguments) }
+    gtag('js', new Date())
+    gtag('config', 'G-FYY3EY8Z1K')
   </script>
-
-  <div id="app"></div>
-
-  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PTKZCFJB" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+</head>
+<body>
+  <script src="//unpkg.com/@ungap/custom-elements"></script>
 </body>
 </html>

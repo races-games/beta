@@ -1,0 +1,61 @@
+{
+  "$schema": "../../../../../packages/data-loaders/schema.json",
+  "inputs": {},
+  "steps": [
+    {
+      "id": "physics",
+      "type": "asset",
+      "loader": "gltf",
+      "source": {
+        "kind": "static",
+        "path": "/assets/vehicle/c45/physics.glb"
+      }
+    },
+    {
+      "id": "graphics",
+      "type": "asset",
+      "loader": "gltf",
+      "source": {
+        "kind": "static",
+        "path": "/assets/vehicle/c45/graphics.gltf"
+      }
+    },
+    {
+      "id": "specs",
+      "type": "data",
+      "source": {
+        "kind": "rest",
+        "url": "/assets/vehicle/c45/specs.json"
+      }
+    },
+    {"id": "backfire3", "type": "asset", "loader": "audio", "source": {"kind": "static", "path": "/assets/vehicle/c45/sounds/backfire3.ogg"}},
+    {"id": "backfire4", "type": "asset", "loader": "audio", "source": {"kind": "static", "path": "/assets/vehicle/c45/sounds/backfire4.ogg"}},
+    {"id": "backfire5", "type": "asset", "loader": "audio", "source": {"kind": "static", "path": "/assets/vehicle/c45/sounds/backfire5.ogg"}},
+    {"id": "backfire6", "type": "asset", "loader": "audio", "source": {"kind": "static", "path": "/assets/vehicle/c45/sounds/backfire6.ogg"}},
+    {"id": "backfire7", "type": "asset", "loader": "audio", "source": {"kind": "static", "path": "/assets/vehicle/c45/sounds/backfire7.ogg"}},
+    {"id": "bodywork", "type": "asset", "loader": "audio", "source": {"kind": "static", "path": "/assets/vehicle/c45/sounds/bodywork.ogg"}},
+    {"id": "engineMax", "type": "asset", "loader": "audio", "source": {"kind": "static", "path": "/assets/vehicle/c45/sounds/engine_max.ogg"}},
+    {"id": "engineOffHigh", "type": "asset", "loader": "audio", "source": {"kind": "static", "path": "/assets/vehicle/c45/sounds/engine_off_high.ogg"}},
+    {"id": "engineOffLow", "type": "asset", "loader": "audio", "source": {"kind": "static", "path": "/assets/vehicle/c45/sounds/engine_off_low.ogg"}},
+    {"id": "engineOffMid", "type": "asset", "loader": "audio", "source": {"kind": "static", "path": "/assets/vehicle/c45/sounds/engine_off_mid.ogg"}},
+    {"id": "engineOffMin", "type": "asset", "loader": "audio", "source": {"kind": "static", "path": "/assets/vehicle/c45/sounds/engine_off_min.ogg"}},
+    {"id": "engineOnHigh", "type": "asset", "loader": "audio", "source": {"kind": "static", "path": "/assets/vehicle/c45/sounds/engine_on_high.ogg"}},
+    {"id": "engineOnLow", "type": "asset", "loader": "audio", "source": {"kind": "static", "path": "/assets/vehicle/c45/sounds/engine_on_low.ogg"}},
+    {"id": "engineOnMid", "type": "asset", "loader": "audio", "source": {"kind": "static", "path": "/assets/vehicle/c45/sounds/engine_on_mid.ogg"}},
+    {"id": "engineOnMin", "type": "asset", "loader": "audio", "source": {"kind": "static", "path": "/assets/vehicle/c45/sounds/engine_on_min.ogg"}},
+    {"id": "engineIdle", "type": "asset", "loader": "audio", "source": {"kind": "static", "path": "/assets/vehicle/c45/sounds/engine_idle.ogg"}},
+    {"id": "flutter", "type": "asset", "loader": "audio", "source": {"kind": "static", "path": "/assets/vehicle/c45/sounds/flutter.ogg"}},
+    {"id": "missgear", "type": "asset", "loader": "audio", "source": {"kind": "static", "path": "/assets/vehicle/c45/sounds/missgear.ogg"}},
+    {"id": "skid", "type": "asset", "loader": "audio", "source": {"kind": "static", "path": "/assets/vehicle/c45/sounds/skid.ogg"}},
+    {"id": "kerb", "type": "asset", "loader": "audio", "source": {"kind": "static", "path": "/assets/vehicle/c45/sounds/kerb.ogg"}},
+    {"id": "grass", "type": "asset", "loader": "audio", "source": {"kind": "static", "path": "/assets/vehicle/c45/sounds/grass.ogg"}},
+    {"id": "sand", "type": "asset", "loader": "audio", "source": {"kind": "static", "path": "/assets/vehicle/c45/sounds/sand.ogg"}},
+    {"id": "gravel", "type": "asset", "loader": "audio", "source": {"kind": "static", "path": "/assets/vehicle/c45/sounds/gravel.ogg"}},
+    {"id": "transmission", "type": "asset", "loader": "audio", "source": {"kind": "static", "path": "/assets/vehicle/c45/sounds/transmission2.ogg"}},
+    {"id": "tractionControl", "type": "asset", "loader": "audio", "source": {"kind": "static", "path": "/assets/vehicle/c45/sounds/traction_control.ogg"}},
+    {"id": "turbo", "type": "asset", "loader": "audio", "source": {"kind": "static", "path": "/assets/vehicle/c45/sounds/turbo.ogg"}},
+    {"id": "tyreExplosion", "type": "asset", "loader": "audio", "source": {"kind": "static", "path": "/assets/vehicle/c45/sounds/tyre_explosion.ogg"}},
+    {"id": "tyreRolling", "type": "asset", "loader": "audio", "source": {"kind": "static", "path": "/assets/vehicle/c45/sounds/tyre_rolling.ogg"}},
+    {"id": "wind", "type": "asset", "loader": "audio", "source": {"kind": "static", "path": "/assets/vehicle/c45/sounds/wind.ogg"}}
+  ]
+}
